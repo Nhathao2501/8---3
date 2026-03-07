@@ -1,59 +1,133 @@
 <!DOCTYPE html>
-<html>
-<head>
+<html lang="vi">
 <meta charset="UTF-8">
-<title>Chúc mừng 8/3</title>
+<title>Món Quà</title>
+<link rel="stylesheet" href="style.css">
 
-<style>
-body{
-    background: linear-gradient(45deg,#ff9a9e,#fad0c4);
-    font-family: Arial;
-    text-align:center;
-    padding-top:100px;
-}
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script&display=swap" rel="stylesheet">
+<head>
 
-.box{
-    background:white;
-    width:400px;
-    margin:auto;
-    padding:40px;
-    border-radius:20px;
-    box-shadow:0 10px 30px rgba(0,0,0,0.2);
-}
-
-h1{
-    color:#ff4d6d;
-}
-
-p{
-    font-size:18px;
-}
-</style>
-
+<title>Love Letter</title>
 </head>
-
 <body>
 
-<div class="box">
-
-<h1>Chúc mừng 8/3 ❤️</h1>
-
-<p>
-Chúc em luôn xinh đẹp, vui vẻ  
-và luôn gặp thật nhiều may mắn.
-</p>
-
-<p>
-Cảm ơn em vì đã xuất hiện  
-và làm cuộc sống của anh  
-trở nên đặc biệt hơn.
-</p>
-
-<p>
-Từ: Người luôn nghĩ về em 💖
-</p>
+<div class="hearts"></div>
+<div class="flowers"></div>
 
 </div>
+<!-- PASSWORD -->
+<div id="passwordPage">
+
+<div class="box passwordBox">
+
+<h2>🌸 Nhập mật khẩu để mở món quà 🌸</h2>
+
+<input type="password" id="passwordInput">
+
+<button onclick="checkPassword()">💝 Mở quà</button>
+
+<p id="error"></p>
+
+
+
+</div>
+
+</div>
+
+<!-- MENU -->
+<div id="menuPage" class="hidden">
+
+<div class="menu">
+
+<div class="card" onclick="openMusic()">
+🎵
+<p>Music</p>
+</div>
+
+<div class="card" onclick="showEnvelope()">
+💌
+<p>Letter</p>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- MUSIC -->
+
+<div id="musicPage" class="hidden">
+
+<div class="musicBox">
+
+<span onclick="closeMusic()" class="close">✖</span>
+
+<h3>Music Player</h3>
+
+<img id="musicImg" src="em.jpg">
+
+<audio id="audio" controls autoplay loop>
+<source src="noinaycoanh.mp3">
+</audio>
+
+<div class="list">
+
+<div onclick="changeSong(this,'noinaycoanh.mp3','em.jpg')">❤️Nơi này có anh❤️</div>
+<div onclick="changeSong(this,'daouochongkong.mp3','em.jpg')">❤️Dạo Ước Hong Kong❤️</div>
+<div onclick="changeSong(this,'vathela.mp3','em.jpg')">❤️Và Thế Là❤️</div>
+<div onclick="changeSong(this,'track06xnoinaycoanh.mp3','em.jpg')">❤️Track 06❤️</div>
+<div onclick="changeSong(this,'thhithamthichthathinh.mp3','em.jpg')">❤️Thì Thầm Thích Thả Thính❤️</div>
+<div onclick="changeSong(this,'chatgayhai.mp3','em.jpg')">❤️Chất Gây Hại❤️</div>
+
+</div>
+
+<div class="tulip-area">🌷 🌷 🌷</div>
+
+</div>
+
+</div>
+
+
+<!-- ENVELOPE -->
+
+<div id="envelopePage" class="hidden">
+
+<div class="envelope" onclick="openLetter()">
+
+<div class="wing">💖</div>
+
+<div class="heart">💌</div>
+
+<div class="wing">💖</div>
+
+</div>
+
+</div>
+
+
+
+<!-- LETTER -->
+
+<div id="letterPage" class="hidden">
+
+<div class="letterBox">
+
+<button class="backBtn" onclick="showPage('menuPage')">⬅ Menu</button>
+
+<img src="em.jpg">
+
+<div class="letterTextArea">
+
+<p id="text"></p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
